@@ -1,0 +1,53 @@
+{
+  "common": {
+    "title": "ZenSpace"
+  },
+  "landing": {
+    "title": "ZenSpace",
+    "subtitle": "Optimisez votre espace avec l'IA",
+    "description": "Capturez une pièce encombrée et visualisez instantanément des propositions de réaménagement générées par l'IA",
+    "camera": {
+      "title": "Caméra",
+      "description": "Prendre une photo"
+    },
+    "gallery": {
+      "title": "Galerie",
+      "description": "Choisir une photo"
+    },
+    "selectEntry": "Sélectionnez votre point d'entrée"
+  },
+  "camera": {
+    "back": "Retour",
+    "flash": "Flash"
+  },
+  "processing": {
+    "title": "L'IA réorganise votre espace...",
+    "subtitle": "Cela peut prendre quelques secondes",
+    "applyingStyle": "Application du style {style}...",
+    "generatingPlan": "Trace du plan en cours..."
+  },
+  "result": {
+    "design": "Design",
+    "plan": "Plan 2D",
+    "download": "Télécharger",
+    "back": "Retour",
+    "save": "Sauvegarder",
+    "share": "Partager"
+  },
+  "styles": {
+    "modern": "Moderne",
+    "scandinavian": "Scandinave",
+    "industrial": "Industriel",
+    "zen": "Zen",
+    "luxury": "Luxe"
+  },
+  "errors": {
+    "invalidImage": "Veuillez sélectionner une image valide",
+    "imageTooLarge": "L'image est trop volumineuse (max 10MB)",
+    "readError": "Erreur lors de la lecture de l'image",
+    "connectionError": "Erreur de connexion",
+    "processingError": "Erreur lors du traitement de l'image",
+    "planError": "Erreur lors de la génération du plan"
+  }
+}
+

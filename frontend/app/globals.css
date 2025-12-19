@@ -1,0 +1,46 @@
+@import "tailwindcss";
+/* 
+   En v4, plus besoin de @tailwind base/components/utilities.
+   L'import unique ci-dessus inclut tout.
+*/
+/* Définition du thème directement en CSS (Nouveauté v4) */
+@theme {
+  /* Couleurs primaires - Bleu/Cyan moderne */
+  --color-primary: #06b6d4; /* Cyan-500 */
+  --color-primary-dark: #0891b2; /* Cyan-600 */
+  --color-primary-light: #22d3ee; /* Cyan-400 */
+  
+  /* Couleurs secondaires - Teal/Blue */
+  --color-secondary: #0ea5e9; /* Sky-500 */
+  --color-secondary-dark: #0284c7; /* Sky-600 */
+  --color-secondary-light: #38bdf8; /* Sky-400 */
+  
+  /* Couleurs d'accent */
+  --color-accent: #14b8a6; /* Teal-500 */
+  --color-accent-dark: #0d9488; /* Teal-600 */
+  
+  /* Utilitaires Tailwind avec nos couleurs */
+  --color-primary-50: #ecfeff;
+  --color-primary-100: #cffafe;
+  --color-primary-200: #a5f3fc;
+  --color-primary-300: #67e8f9;
+  --color-primary-400: #22d3ee;
+  --color-primary-500: #06b6d4;
+  --color-primary-600: #0891b2;
+  --color-primary-700: #0e7490;
+  --color-primary-800: #155e75;
+  --color-primary-900: #164e63;
+}
+
+/* Vos styles globaux */
+:root {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+html, body {
+  overscroll-behavior: none; 
+  height: 100dvh; 
+  width: 100vw;
+  overflow: hidden;
+}

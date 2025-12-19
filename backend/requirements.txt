@@ -1,0 +1,6 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6    # Indispensable pour l'upload d'images (Form Data)
+python-dotenv==1.0.1       # Pour lire le fichier .env
+httpx==0.26.0              # Client HTTP asynchrone (pour appeler l'API Stable Diffusion)
+pillow==10.2.0             # Traitement d'image basique (redimensionnement, conversion)

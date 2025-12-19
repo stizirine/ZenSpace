@@ -1,0 +1,37 @@
+services:
+  # Service Frontend (Next.js PWA)
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      target: runner
+    container_name: zenspace-frontend
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+      - NEXT_PUBLIC_API_URL=http://localhost:8000
+    depends_on:
+      - backend
+    networks:
+      - zenspace-network
+    # Profiles permet de grouper, mais ici on utilisera le nom du service pour cibler
+    restart: always
+
+  # Service Backend (API IA)
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: zenspace-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env
+    networks:
+      - zenspace-network
+    restart: always
+
+networks:
+  zenspace-network:
+    driver: bridge
